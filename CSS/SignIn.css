@@ -1,0 +1,457 @@
+*,::before,
+*::after{
+   box-sizing: border-box;
+}
+*{
+   margin: 0;
+   padding: 0;
+}
+.bodyy{
+    font-family: century;
+    background:linear-gradient(90deg , rgb(184, 25, 136),rgb(14, 122, 150)) ;
+    /* background:rgba(0, 0, 0, 0.5) url(../Propics/hx.jpeg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+   margin-bottom: 300px;
+   min-height: 100vh;
+   width: 100%;
+   /* background-blend-mode: darken; */
+}
+.nav{
+    position: fixed;
+   top: 0;
+ display: flex;
+   gap: 50px; 
+   cursor: pointer;
+   background: rgb(0, 0, 0);
+   position: fixed;
+   align-items: center;
+   z-index: 1000;
+width: 100%;
+height: 50px;
+
+}
+/* .nav:hover{
+    background-color: rgba(17, 17, 17, 0.295);
+} */
+
+.logo{
+    display: flex;
+    cursor: wait;
+}
+.l{
+   color: rgb(255, 255, 255); 
+}
+.l:hover{
+    color:  rgb(130, 251, 255);
+}
+ .code{
+    font-size: 20px;
+    display: flex;
+    color: rgb(29, 240, 255);
+ }
+.skul{
+    font-size: 13px;
+    color:  rgb(224, 200, 66);
+}
+
+
+ul{
+   
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    justify-content: space-evenly;
+    gap: 35px;
+    list-style: none;
+    font-size: 12px;
+    color: rgb(0, 247, 255);
+    font-weight: bold;
+    font-style: oblique;
+   
+   
+}
+li:hover{
+    color: rgb(107, 208, 255); 
+    
+
+}
+
+.fa-square-instagram{
+font-size: 15px;
+
+color: rgb(235, 55, 160);
+background-color: rgb(245, 123, 9);
+clip-path: inset(0px 0px 0px 0px round 2px 2px);
+transition: transform 300ms ;
+}
+.fa-square-instagram:hover{
+    transform: scale(1.1);
+    box-shadow: 5px 5px 25px 0 rgb(160, 14, 14);
+}
+
+
+ .fa-twitter{
+   font-size: 15px;
+   color: rgb(3, 121, 255);
+   background-color: rgb(255, 255, 255);
+    clip-path: inset(0px 0px 0px 0px round 2px 2px);
+    transition: transform 300ms ;
+}
+  
+.fa-twitter:hover{
+    transform: scale(1.1);
+}       
+
+.fa-tiktok{
+font-size: 15px;
+border-color: aliceblue;
+border-style: solid;
+border-width: 0.5px;
+background-color: black;
+  color: rgb(255, 255, 255); 
+    clip-path: inset(0px 0px 0px 0px round 2px 2px);
+   transition: transform 300ms ;
+}
+.fa-tiktok:hover{
+    transform: scale(1.1);
+}       
+
+.fa-linkedin{
+font-size: 15px;
+   color:  rgb(45, 111, 255);
+    background-color: rgb(253, 254, 255);
+   
+clip-path: inset(0px 0px 0px 0px round 2px 2px);
+transition: transform 300ms ;
+}
+.fa-linkedin:hover{
+    transform: scale(1.1);
+}  
+.contact{
+    background-color: rgba(131, 145, 156, 0.308);
+    display: grid;
+    grid-auto-columns:  1fr 1fr;
+    gap: 2em;
+    padding: 5px;
+    border-style: dotted;
+   border-width: 0.5px;
+     border-color: rgb(66, 179, 224) ;
+     
+}   
+.design{
+    background-color: rgba(97, 110, 119, 0.308); 
+    color: rgb(224, 200, 66);
+     padding: 5px;
+     font-style: normal;
+     font-weight: bold;
+     border-style: dotted;
+   border-width: 0.5px;
+     border-color: rgb(66, 179, 224) ;
+     
+}
+.design:hover{
+    text-decoration: underline;
+    
+}
+.d{
+    color: azure;
+    
+}
+summary{
+    display: flex;
+}
+.pic{
+    display: flex;
+    border-style: dotted;
+   border-width: 0.5px;
+     border-color: rgb(66, 179, 224) ;
+     
+ flex-direction: row;
+    align-items: center;
+    justify-content: stretch;
+}
+.pic img{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+
+    clip-path: circle(20px at 50%);
+    
+}
+
+.name{
+    font-size: x-small;
+    
+}
+.side{
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+right: 0;
+padding-bottom: 10px;
+
+    
+}
+.side::after{
+align-items: center;
+}
+.search{
+    max-width: 60vw;
+    height: 40px;
+    background: transparent;
+    border: 1px solid  rgb(224, 200, 66);
+    color: white;
+    padding: 0 10px;
+    border-radius: 5px 0 0 5px;
+    /* position: fixed; */
+   /* right: 0; */
+
+}
+.search::placeholder{
+    color:  rgb(66, 179, 224);
+}
+.fa-microphone{
+    position: relative;
+    left: -30px;
+    bottom: -20px;
+    background-color: rgba(0, 255, 255, 0.39);
+    height: 25px;
+    width:25px;
+    padding: 4px;
+    clip-path: circle(10px at 50%);
+    transition: 1400ms;
+    right: 0;
+
+}
+.fa-microphone:hover{
+    transform: scale(1.3);
+}
+.btn{
+    margin-top: 10px;
+    width: 60px;
+    height: 40px;
+    background:  rgb(224, 200, 66);
+    font-weight: bold;
+    border: 1px solid  rgb(224, 200, 66);;
+    border-radius: 0 5px 5px 0;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+     position:relative;
+   left: -20px;
+}
+.btn:hover{
+    background: linear-gradient(90deg , rgb(224, 200, 66),rgb(45, 207, 248));
+    transform: scale(1);
+}
+
+.container{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content:space-between;
+
+
+}  
+
+.contain1{
+    height: 400px;
+   margin-left: 30px;
+    margin-top: 200px;
+    background-color: rgba(0, 0, 0, 0.342);
+padding: 10px;
+border-style: dotted;
+   border-width: 1px;
+     border-color: rgb(66, 179, 224) ;
+     border-radius: 20px; 
+    
+   transition: transform 1700ms ;
+}
+.contain1:hover{
+    transform: scale(1.1);
+    box-shadow: 3px 3px 5px  rgba(7, 128, 209, 0.712);
+}    
+
+
+.w{
+    font-weight:bold;
+    font-size: 30px;
+    color: aliceblue;
+}
+.dev{
+    font-weight: bolder;
+    font-size: 40px;
+    color: rgb(224, 200, 66);
+}
+.ex{
+
+    font-size: 15px;
+    color: aliceblue;
+}
+.button{
+    margin-top: 20px;
+    border-style: none;
+    background-color:rgba(40, 194, 255, 0.158) ;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    color: rgb(17, 221, 211);
+    font-size: 20px;
+    font-style: bold;
+    position: relative;
+    left: 120px;
+  transition: transform 1700ms;
+   box-shadow: -2px 2px 2px  rgba(0, 255, 213, 0.514);
+}
+button:hover{
+transform: scale(1.1);
+    box-shadow: -2px 2px 2px rgba(7, 128, 209, 0.712); 
+}
+
+.contain2{
+    margin-right: 30px;
+     margin-top: 200px;
+    background-color: rgba(0, 0, 0, 0.342);
+padding: 10px;
+border-style: dotted;
+border-radius: 20px;
+   border-width: 1px;
+     border-color: rgb(66, 179, 224) ; 
+     width: 220px;
+    height: 330px;
+    position: relative;
+     transition: transform 1700ms ;
+}
+.contain2:hover{
+    transform: scale(1.1);
+    box-shadow: 3px 3px 6px  rgba(209, 7, 199, 0.411);
+}    
+
+
+
+.be{
+    font-size: 13px;
+    color:  rgb(224, 200, 66);
+   position: relative;
+   left: 50px;
+}
+.si{
+    position: relative;
+   left: 15px; 
+}
+hr{
+    border: none;
+    background-color: rgb(0, 183, 255);
+    height: 1px;
+    width: 200px;
+}
+input{
+
+  border-style: none;
+  background: transparent;
+    /* background-color: rgba(17, 221, 211, 0.192); */
+      color:rgb(255, 255, 255) ;
+      width: 200px;
+      height: 30px;
+      border-radius: 5px;
+border-bottom: 1px solid  rgba(255, 226, 63, 0.589);
+       margin-top: 10px;
+       padding: 10px;
+}
+input:hover{
+    border-style: dotted;
+     border-color: rgb(0, 255, 242) ; 
+    border-width: 0.1px;
+}
+::placeholder{
+    color:  rgba(255, 226, 63, 0.589);
+    font-size: 15px;
+}
+input:focus{
+    outline: none;
+}
+
+.password{
+  margin-top: 20px; 
+}
+.login{
+    border-style: dotted;
+    margin-top: 20px;
+    width: 100px;
+    position: relative;
+    left: 50px;
+     border-color: rgb(0, 255, 242) ; 
+    border-width: 0.1px;
+}
+.lo{
+    
+  color: rgb(255, 255, 255);
+    font-size: 12px;
+    position: relative;
+    left:67px;  
+}
+.do{ 
+    margin-top: 20px; 
+    color: rgb(255, 255, 255);
+    font-size: 11px;
+    position: relative;
+    left: 50px;
+}
+.s{
+    color:  rgb(224, 200, 66);
+font-weight: bold;
+ position: relative;
+    left: 30px;
+}
+.s:hover{
+ text-decoration: underline;
+}
+.handles{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    left:37px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    transition: transform 1500ms ;
+}
+.handles:hover{
+transform: scale(1.1);
+}
+
+.custom-shape-divider-bottom-1767864757 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1767864757 svg {
+    position: relative;
+    display: block;
+    width: calc(128% + 1.3px);
+    height: 188px;
+    transform: rotateY(180deg);
+     
+  
+}
+
+.custom-shape-divider-bottom-1767864757 .shape-fill {
+    fill: #c5a413cc;
+    /* position: relative;
+   padding: 200px; */
+}
+
+/** For mobile devices **/
+@media (max-width: 767px) {
+    .custom-shape-divider-bottom-1767864757 svg {
+        width: calc(107% + 1.3px);
+        height: 266px;
+    }
+}

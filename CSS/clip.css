@@ -1,0 +1,125 @@
+*,
+*::before
+*::after{
+box-sizing: border-box;
+}
+*{
+    margin: 0%;
+padding: 0cap;
+}
+
+    
+
+main{
+background-color: black;
+color: aliceblue;
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+
+
+
+}
+ul{
+list-style: none;
+display: flex;
+flex-direction: row;
+gap: 40px;
+justify-content: space-between;
+
+
+}
+
+
+body{
+background: #c32270;
+background: linear-gradient(0deg, rgba(195, 34, 112, 1) 25%, rgba(45, 225, 253, 1) 100%);
+background-repeat: no-repeat;
+}
+
+
+.one{
+    background-color: rgb(245, 211, 20);
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 700px;
+    padding: 30px;
+    clip-path: inset(0px 0px 0px 0px round 0px 100px);
+
+  
+}
+.two{
+   border-radius: 50%;
+    margin-right: 500px;
+    padding: 30px; 
+    display: grid ;
+    clip-path:circle(60px at 50%) ;
+    animation-name: infinitecircles;
+    animation-duration: 3s;
+    
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes infinitecircles{
+from{
+    clip-path: circle(40%);
+}
+50%{
+    clip-path: circle(5%);
+}
+to{
+    clip-path: circle(40%);
+}
+}
+
+
+.three{
+    background-color: rgb(0, 196, 137);
+ margin-right: 730px;
+ padding: 30px;
+ clip-path: ellipse(80px 60px at 45%);
+    
+
+
+}
+.four{
+    background-color: rgb(43, 128, 255);
+    margin-right: 500px;
+    margin-left: 20px;
+    padding: 30px;
+    clip-path: polygon(50% 0%,100%50%,50% 100%,0% 50%);
+}
+ .five{
+    width: 200px;
+    height: 200px;
+    background-color: #22c33d;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    position: relative;
+    clip-path:path("M 10,40 L70,40 A 10,10, 0,0,0 80,30 L80,10 A 10,10 0,0,1 90,0 L 140,0 A 10,10 0,0,1  150,10 L 150,190 A 10,10, 0,0,1 140,200 L 10,200 A 10,10, 0,0,1 0,190 L 0,50 A 10,10, 0,0,1 10,40 Z");
+    
+ }
+ 
+ .title{
+    position: absolute;
+    top: 0;
+    clip-path: inset(0px 0px 0px 0px round 10px 0px);
+
+    margin-left: 30px;
+    width: 67px;
+    height: 27px;
+    background-color: black;
+    color: aliceblue;
+    font-family: monospace;
+    padding-top: 10px;
+    padding-left:10px ;
+    
+
+
+ }
+ .container{
+    position: relative;
+ }
+ 

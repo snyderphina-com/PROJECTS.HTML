@@ -1,0 +1,39 @@
+
+body{
+    background-color: black;
+}
+
+.box{
+    background-color: rgb(255, 1, 221);
+    width: 200px;
+    height: 200px;
+   justify-content: center;
+   align-items: center;
+   /* display: grid; */
+   margin: 50px;
+    box-shadow: 9px 9px 10px 0   rgba(143, 0, 121, 0.466);
+   position: relative;
+transition: transform 300ms; 
+    
+}
+ .box:hover{
+    transform: scale(1. 1);
+    box-shadow: 18px 18px 10px  rgba(63, 12, 129, 0.644);
+   
+ }
+
+
+.innerbox{
+position: absolute;
+bottom: -6px;
+left: 20px;
+background: rgba(56, 2, 138, 0.767);
+display: grid;
+justify-items: center;
+align-items: center;
+height: 30px;
+width: 50px;
+box-shadow: -10px 10px  6px 0px rgb(38, 6, 80);
+border-radius: 10px;
+}
+

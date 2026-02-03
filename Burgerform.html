@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerForm</title>
+    <link rel="stylesheet" href="CSS/burger.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+    <form action="">
+    <div class="head">
+    <i class="fa-solid fa-burger"></i>
+    <div class="name">Snyder's Burgers</div>
+    </div>
+    <hr><br><br>
+ <div class="label"><label for="text"><b>Name On Order</b></label>
+    <input type="text"class="name2" ></div>
+    <br><br>
+    <div class="bread">
+<h3><b>Choose Your Bread</b></h3><br>
+
+   <ol>
+    <li>White Bread </li>
+    <li>Whole-Wheat Bread</li>
+    <li>Italian Bread</li>
+   </ol><br>
+</div>
+   <label>Please select your bread (from option 1-3)</label>
+<input type="number" min="1" max="3"><br><br>
+   <h3>Meat</h3><br>
+   <div class="meaty">
+
+
+<label for="Beef" class="meat">
+<input type="radio" id="Beef" name="meat" >
+Beef</label>
+
+<label for="Chicken" class="meat" >
+<input type="radio" id="Chicken" name="meat" >
+Chicken</label>
+
+<label for="Pork" class="meat">
+<input type="radio" id="Pork" name="meat" >
+Pork</label>
+
+<label for="Vegie/Salad" class="meat">
+<input type="radio" id="Vegie/Salad" name="meat" >
+Veggie/Salad</label>
+
+</div>
+<br><br>
+<h3>Toppings</h3> <br> 
+<div class="toppings1">
+    <input type="checkbox" id="Lettuce" name="toppings">
+    <label for="Lettuce">Lettuce</label>
+<input type="checkbox" id="Tomatoes" name="toppings">
+    <label for="Tomatoes">Tomatoes</label>
+<input type="checkbox" id="Onions" name="toppings">
+    <label for="Onions">Onions</label>
+<input type="checkbox" id="Pickles" name="toppings">
+    <label for="Pickles">Pickles</label>
+</div><br>
+<div class="toppings2">
+<input type="checkbox" id="Cheese" name="toppings">
+    <label for="Cheese">Cheese</label>
+<input type="checkbox" id="Bacon" name="toppings">
+    <label for="Bacon">Bacon+<b>2$</b></label>
+<input type="checkbox" id="Fruits" name="toppings">
+    <label for="Fruits">Fruits+<b>4$</b></label>
+<select name="Fruits" id="Fruits" >
+    
+<option value="Apple">Apple</option>
+<option value="Pineapple">Pineapple</option>
+<option value="Mango">Mango</option>
+<option value="Berries">Berries</option>
+<option value="Raisins">Raisins</option>
+<option value="Pears">Pears</option>
+<option value="Bannas">Bannas</option>
+<option value="Kiwi">Kiwi</option>
+</datalist>
+</select>
+<input type="checkbox" id="Avocado" name="toppings">
+    <label for="Avocado">Avocado+<b>3$</b></label>
+
+</div>
+<br><br>
+<h4>Comments and Special Instructions</h4> 
+<p>Please list out any special requests,<b><a href="https://www.mayoclinic.org/diseases-conditions"></a>allergies</b> or opinions.</p>
+<textarea placeholder="Write a comment"></textarea>
+   <hr>
+   <div class="footer">
+   
+<input type="submit" value="Order!">
+<input type="reset">
+</div>
+
+</form>
+</body>
+</html></div>
